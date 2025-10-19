@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build --base=/goit-js-hw-team-project/",
+    "build": "vite build --base=/js_120_Dubovko-Olga/",
     "preview": "vite preview"
   },
   "devDependencies": {
